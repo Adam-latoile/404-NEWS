@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: url(deals/night\ \(1\).jpg)no-repeat;
+    background-size: cover;
+    color: #ffffff;
+    
+}
+
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #3a355378;
+    padding: 10px 0;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+   
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: background 0.3s ease
+}
+
+nav a:hover {
+    background-color: #3a35536e;
+}
+nav img {
+    width: 275px;
+    position: absolute;
+    top: -105px;
+    left: -67px;
+    overflow: hidden;
+   
+}
+
+nav .absolute {
+    position: absolute;
+    right: 1px;
+   }
+
+.menu {
+    position: relative;
+    display: inline-block;
+  }
+
+.menu-button {
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+  }
+
+
+.dropdown a {
+    color: black;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+  }
+
+.dropdown a:hover {
+    background-color: #f1f1f1;
+  }
+
+.menu:hover .dropdown {
+    display: block;
+  }
+
+form{
+    width: 61vh;
+    height: 64vh;
+    border-radius: 30px;
+}
+form h1{
+    margin: 12px;
+}
+
+.wrapper{
+    text-align: center;
+    display: flex;
+    border: 1px solid rgba(255, 255, 255, .4);
+    width: 420px;
+    height: 374px;
+    justify-content: center;
+    justify-self: center;
+    backdrop-filter: blur(6px);
+    border-radius: 15px;
+    
+}
+.wrapper .input-box{
+   /* width: 100%;
+    height: 50%;
+    background-color: #432ea3;
+    margin: 30px 0;*/
+   
+}
+.wrapper .remember-forgot{
+    margin: 18px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 29px;
+}
+.wrapper .register-link{
+
+}
+.input-box input{
+   /* width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255,2.);*/
+    border-radius: 20px;
+    padding: 5px 45px 5px 5px;
+    margin: 10px
+    
+}
+.register-link p{
+    display: flex;
+    flex-direction: column;
+}
+.register-link a{
+    width: 11vh;
+    align-self: center;
+}
+
+a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.input-box input::placeholder{
+    color: white;
+    background: transparent;
+}
+
+.input-box input{
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .3);
+    outline-color: #432ea33d;
+    color: white;
+}
+.button{
+    width: 20vh;
+    height: 5vh;
+    border-radius: 20px;
+    font: caption;
+    border: transparent;
+    margin: 18px;
+    background: #af96ea;
+    color: white;
+}
+
+
+.deal-item {
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+.deal-item img {
+    max-width: 300px;
+    
+}
+
+.deal-item h3 {
+    font-size: 1.2em;
+    flex: 1;
+   
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: white;
+    background-color: #3a355378;
+}
+
+
